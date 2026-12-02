@@ -8,52 +8,51 @@ console.log("Storage URL:", supabaseClient.storageUrl);
 
 const personas = [
   // ESTADÍSTICA
-    { id: 1, area: "Estadística", nombre: "Jaquelin Stefania Bermeo Villacres" },
-    { id: 2, area: "Estadística", nombre: "Daniel wilson Orrala Tigrero" },
+    { id: 1, area: "Estadística", nombre: "Jacqueline Stefania Bermeo Villacres" },
+    { id: 2, area: "Estadística", nombre: "Daniel Wilson Orrala Tigrero" },
     { id: 3, area: "Estadística", nombre: "Alisson Belen Salgado Perugachi" },
-    { id: 4, area: "Estadística", nombre: "Darwin Jeferson Bernal Guasgua" },
     { id: 17, area: "Estadística", nombre: "Maria Jared Velastegui Freire" },
 
     // FARMACIA
     { id: 6, area: "Farmacia", nombre: "Britney Yadira Diaz Llerena" },
 
     // PREPARACIÓN
-    { id: 30, area: "Preparación", nombre: "Amanda Sanches Janeth Johanna" },
-    { id: 15, area: "Preparación", nombre: "Angie Adriana Taco García" },
+    { id: 30, area: "Preparación", nombre: "Janeth Johanna Amanta Sanchez" },
+    { id: 15, area: "Preparación", nombre: "Angie Adriana Taco Garcia" },
     { id: 9, area: "Preparación", nombre: "Ingrit Priscila Tipanluisa Salazar" },
     { id: 10, area: "Preparación", nombre: "Evelin Fernanda Herrera Almeida" },
-    { id: 11, area: "Preparación", nombre: "Kevin Andrés Obando Cárdenas" },
+    { id: 11, area: "Preparación", nombre: "Kevin Andres Obando Cardenas" },
 
     // ODONTOLOGÍA
     { id: 12, area: "Odontología", nombre: "Danna Yamile Arteaga Furlan" },
-    { id: 13, area: "Odontología", nombre: "Cinthia Shirley Sacón Cedeño" },
-    { id: 14, area: "Odontología", nombre: "Melany Anahí González Imbaquingo" },
+    { id: 13, area: "Odontología", nombre: "Cinthia Shirley Sacon Cedeño" },
+    { id: 14, area: "Odontología", nombre: "Melany Anahi Gonzalez Imbaquingo" },
 
     // VACUNAS
-    { id: 7, area: "Vacunas", nombre: "Estefany Dayana Pineda Chimaru" },
-    { id: 5, area: "Vacunas", nombre: "Bran Ariel Farinango Zambrano" },
-    { id: 16, area: "Vacunas", nombre: "Miriam Estefania Cevallos Barre" },
+    { id: 7, area: "Vacunas", nombre: "Estefany Dayana Pineda Chimarro" },
+    { id: 5, area: "Vacunas", nombre: "Bryan Ariel Farinango Zambrano" },
+    { id: 16, area: "Vacunas", nombre: "Mirian Estefania Cevallos Barre" },
     { id: 22, area: "Vacunas", nombre: "Heidy Mariela Quinchiguango Quishpe" },
-    { id: 23, area: "Vacunas", nombre: "Anahí Nicol Tutillo Paisano" },
+    { id: 23, area: "Vacunas", nombre: "Anahi Nicol Tutillo Paisano" },
     { id: 24, area: "Vacunas", nombre: "Tanya Lucia Cevallos Barre" },
-    { id: 28, area: "Vacunas", nombre: "Evelin Jhoanna Caicedo Quishpe" },
-    { id: 29, area: "Vacunas", nombre: "Katerine Milleidy Diaz santana" },
+    { id: 28, area: "Vacunas", nombre: "Evelyn Jhoanna Cahueñas Quishpe" },
+    { id: 29, area: "Vacunas", nombre: "Katerine Milleidy Diaz Santana" },
 
     // ARCHIVOS
     { id: 4, area: "Archivos", nombre: "Darwin Jeferson Bernal Guasgua" },
     { id: 26, area: "Archivos", nombre: "Juan Sebastian Majin Pillajo" },
-    { id: 27, area: "Archivos", nombre: "Brithany Naomi Aguirre Irua" },
-    { id: 31, area: "Archivos", nombre: "Saida Marianela Ferrín Muendez" },
+    { id: 27, area: "Archivos", nombre: "Brithany Nahomi Aguirre Irua" },
+    { id: 31, area: "Archivos", nombre: "Saida Marianela Ferrin Muentes" },
     { id: 25, area: "Archivos", nombre: "Gloria Nayely Noquez Vasquez" },
     { id: 32, area: "Archivos", nombre: "Melany Andrea Santi Tapia" },
 
     // MATRICES
-    { id: 18, area: "Matrices", nombre: "Stalyn Rodolfo Quinchiguango Yanez" },
-    { id: 8, area: "Matrices", nombre: "Jhony Israel Chaves Concha" },
+    { id: 18, area: "Matrices", nombre: "Rodolfo Stalyn Quinchiguango Yanez" },
+    { id: 8, area: "Matrices", nombre: "Jhony Israel Chavez Concha" },
 
     // ENCUESTAS
-    { id: 20, area: "Encuestas", nombre: "Estefanía Dayana Cuastumal Josa" },
-    { id: 21, area: "Encuestas", nombre: "José Daniel Zambrano Servonet" },
+    { id: 20, area: "Encuestas", nombre: "Estefania Dayana Cuastumal Josa" },
+    { id: 21, area: "Encuestas", nombre: "Jose Daniel Zambrano Servonet" },
     { id: 19, area: "Encuestas", nombre: "Mateo Alexander Escobar Caiza" },
 
 

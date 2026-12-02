@@ -8,9 +8,9 @@ body {
     min-height: 100vh;
     background: linear-gradient(
         135deg,
-        #1e398ab0,
-        #916fd09f,
-        #d693fd77
+        #cad5f4,
+        #dbcff4f7,
+        #e4cef1fb
     ),
     url("_ (2).gif");
     background-size: cover;
@@ -18,7 +18,7 @@ body {
     background-position: center;
 
     background-attachment: fixed;
-    color: #1e293b;
+    color: #373535;
     font-family: system-ui, Arial, sans-serif;
     padding: 28px 12px;
 }
@@ -55,9 +55,9 @@ h1 {
     background:
         linear-gradient(
             90deg,
-            #3f0048,
-            #660b72,
-            #3f0048
+            #524654,
+            #372e38,
+            #392b3b
         );
 
     -webkit-background-clip:
@@ -93,7 +93,7 @@ select {
     border: 1px solid #7badeb;
     border-radius: 8px;
     font: inherit;
-    background: rgba(241, 212, 255, 0.78)
+    background: rgba(239, 230, 244, 0.78)
 }
 
 .two {
@@ -114,7 +114,7 @@ button {
 }
 
 .nota {
-    color: #10edab;
+    color: #f72f2f;
     font-size: .85rem
 }
 
